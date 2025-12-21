@@ -1,0 +1,46 @@
+{
+  "india": [
+    "https://www.thehindu.com/rss/",
+    "https://timesofindia.indiatimes.com/rssfeeds/1221656.cms",
+    "https://pib.gov.in/rssfeed.aspx"
+  ],
+
+  "usa": [
+    "https://feeds.reuters.com/reuters/topNews",
+    "https://apnews.com/apf-rss",
+    "http://rss.cnn.com/rss/edition.rss"
+  ],
+
+  "uk": [
+    "http://feeds.bbci.co.uk/news/rss.xml",
+    "https://www.theguardian.com/world/rss"
+  ],
+
+  "france": [
+    "https://www.lemonde.fr/rss/en_continu.xml"
+  ],
+
+  "germany": [
+    "https://www.dw.com/en/rss/s-13682"
+  ],
+
+  "japan": [
+    "https://www3.nhk.or.jp/rss/news/cat0.xml"
+  ],
+
+  "australia": [
+    "https://www.abc.net.au/news/feed/51120/rss.xml"
+  ],
+
+  "canada": [
+    "https://www.cbc.ca/cmlink/rss-topstories"
+  ],
+
+  "brazil": [
+    "https://g1.globo.com/rss/g1/"
+  ],
+
+  "south africa": [
+    "https://www.news24.com/rss"
+  ]
+}
